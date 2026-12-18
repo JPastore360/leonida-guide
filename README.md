@@ -14,3 +14,6 @@ O site é estático. Para publicar com GitHub Pages:
 - Os mapas externos pertencem aos respectivos criadores e podem mudar.
 - Glitches e recompensas não são declarados ativos sem confirmação recente.
 - Projeto independente de fã, sem vínculo com Rockstar Games.
+
+
+Deploy automático configurado com habilitação do GitHub Pages pelo workflow.
