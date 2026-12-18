@@ -17,3 +17,6 @@ O site é estático. Para publicar com GitHub Pages:
 
 
 Deploy automático configurado com habilitação do GitHub Pages pelo workflow.
+
+
+Publicação Pages: nova tentativa após habilitar GitHub Actions nas configurações do repositório.
