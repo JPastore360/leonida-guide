@@ -20,3 +20,6 @@ Deploy automático configurado com habilitação do GitHub Pages pelo workflow.
 
 
 Publicação Pages: nova tentativa após habilitar GitHub Actions nas configurações do repositório.
+
+
+Nova publicação: execução limpa do GitHub Pages.
