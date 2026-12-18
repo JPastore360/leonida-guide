@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101915"><meta name="description" content="Guia mobile de GTA VI: mapa de Leonida, dinheiro, veículos, armas, colecionáveis e checklist.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>LEONIDA GUIDE · GTA VI</title>
+<style>
+:root{color-scheme:dark;--bg:#0b100e;--panel:#141d19;--panel2:#1b2822;--line:#2a3b32;--text:#eef5ef;--muted:#a8b8ad;--lime:#b8f36b;--gold:#f2c66d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#294334 0,transparent 42%),var(--bg);color:var(--text);font:16px system-ui,-apple-system,Segoe UI,sans-serif;padding-bottom:86px}
+header{padding:22px 18px 16px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--lime);font-size:11px;letter-spacing:3px;font-weight:800}.brand{font-size:28px;font-weight:950;letter-spacing:-1px;margin:5px 0}.brand span{color:var(--lime)}.sub{color:var(--muted);font-size:13px}
+main{max-width:850px;margin:auto;padding:16px}.hero{background:linear-gradient(135deg,#263b30,#14221b);border:1px solid #405746;border-radius:20px;padding:20px;margin-bottom:16px}.hero h1{font-size:23px;line-height:1.1;margin:7px 0}.hero p{color:#c5d4c9;font-size:14px}.tag{display:inline-block;color:#152015;background:var(--lime);font-size:10px;font-weight:900;padding:5px 8px;border-radius:20px;letter-spacing:1px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile,.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px}.tile{min-height:105px;text-align:left;color:var(--text);cursor:pointer}.tile b{display:block;margin:8px 0 3px;font-size:15px}.tile small{color:var(--muted)}.ico{font-size:22px}.section{margin:22px 0 10px;font-size:17px}.card{margin:10px 0}.card h3{margin:0 0 7px;font-size:16px}.muted{color:var(--muted);font-size:13px;line-height:1.5}.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--lime);color:#152015;text-decoration:none;border:0;border-radius:12px;padding:11px 14px;font-weight:850;font-size:13px;margin:7px 6px 0 0;cursor:pointer}.btn.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--text)}.nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;gap:3px;padding:8px 5px calc(8px + env(safe-area-inset-bottom));background:#101915f2;border-top:1px solid var(--line);backdrop-filter:blur(14px);z-index:5}.nav button{border:0;background:none;color:var(--muted);font-size:10px;padding:5px 3px;min-width:0;flex:1}.nav button.active{color:var(--lime)}.nav span{display:block;font-size:18px;margin-bottom:2px}.page{display:none}.page.active{display:block}.check{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}.check input{accent-color:var(--lime);width:19px;height:19px}.progress{height:8px;background:#26352c;border-radius:20px;overflow:hidden;margin:10px 0}.progress div{height:100%;background:var(--lime);width:0}.pill{font-size:10px;border:1px solid var(--line);border-radius:20px;padding:4px 8px;color:var(--muted)}input[type=search]{width:100%;background:#0d1511;border:1px solid var(--line);padding:13px;border-radius:12px;color:var(--text);font:inherit;margin:8px 0}a{color:var(--lime)}.notice{border-left:3px solid var(--gold);padding:10px 12px;background:#292419;border-radius:7px;color:#e7d9b8;font-size:12px;line-height:1.5}.footer{text-align:center;color:#718078;font-size:11px;padding:25px 10px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.brand{font-size:34px}}
+</style>
+</head>
+<body>
+<header><div class="eyebrow">FIELD GUIDE · LEONIDA</div><div class="brand">LEONIDA <span>GUIDE</span></div><div class="sub">Seu companheiro de exploração em GTA VI</div></header>
+<main>
+<section id="home" class="page active">
+<div class="hero"><span class="tag">GTA VI · GUIA DE JOGO</span><h1>Explore Leonida.<br>Não deixe nada para trás.</h1><p>Mapa interativo, atalhos úteis e seu progresso em um só lugar — otimizado para celular.</p><button class="btn" onclick="show('map')">ABRIR MAPA ↗</button></div>
+<div class="grid">
+<button class="tile" onclick="show('money')"><span class="ico">💵</span><b>Dinheiro</b><small>Roubos, atividades e oportunidades</small></button>
+<button class="tile" onclick="show('glitches')"><span class="ico">⚡</span><b>Glitches</b><small>Exploit e bugs relatados</small></button>
+<button class="tile" onclick="show('map')"><span class="ico">🗺️</span><b>Mapa completo</b><small>Locais, lojas e segredos</small></button>
+<button class="tile" onclick="show('collect')"><span class="ico">🔎</span><b>Checklist</b><small>Marque o que já encontrou</small></button>
+<button class="tile" onclick="show('arsenal')"><span class="ico">🔫</span><b>Arsenal</b><small>Armas e veículos</small></button>
+<button class="tile" onclick="show('tips')"><span class="ico">🧭</span><b>Dicas</b><small>Progresso e exploração</small></button>
+</div>
+<h2 class="section">Seu progresso</h2><div class="card"><div style="display:flex;justify-content:space-between"><b>Itens marcados</b><b id="count">0 / 12</b></div><div class="progress"><div id="bar"></div></div><div class="muted">O checklist fica salvo neste navegador.</div></div>
+<div class="notice">Atenção: localizações e glitches podem mudar após atualizações do jogo. O guia separa informações verificadas de relatos da comunidade; não trate rumor como método garantido.</div>
+</section>
+<section id="map" class="page"><h2 class="section">🗺️ Mapa interativo de Leonida</h2><p class="muted">Abra um mapa completo em outra aba. Use filtros para esconder categorias e encontrar exatamente o que procura.</p>
+<div class="card"><h3>Mapa GTA6Bugs</h3><p class="muted">Mapa comunitário com missões, easter eggs, colecionáveis e pontos de interesse.</p><a class="btn" href="https://gta6bugs.com/map" target="_blank" rel="noopener">ABRIR MAPA ↗</a></div>
+<div class="card"><h3>IGN · Leonida</h3><p class="muted">Mapa interativo com marcadores e filtros.</p><a class="btn secondary" href="https://www.ign.com/maps/gta-6/leonida" target="_blank" rel="noopener">ABRIR IGN ↗</a></div>
+<div class="card"><h3>Map Genie</h3><p class="muted">Mapa detalhado com camadas e categorias.</p><a class="btn secondary" href="https://mapgenie.io/grand-theft-auto-6/maps/leonida" target="_blank" rel="noopener">ABRIR MAP GENIE ↗</a></div>
+</section>
+<section id="money" class="page"><h2 class="section">💵 Dinheiro e oportunidades</h2>
+<div class="card"><h3>Priorize atividades repetíveis</h3><p class="muted">Confira no mapa os roubos, lojas, caixas eletrônicos, cofres e atividades disponíveis na região. Compare o risco, o deslocamento e o retorno antes de repetir uma rota.</p><a class="btn" href="https://gta6bugs.com/map" target="_blank" rel="noopener">VER PONTOS NO MAPA ↗</a></div>
+<div class="card"><h3>Roubos e estabelecimentos</h3><p class="muted">Use os filtros de lojas, bancos, joalherias, conveniências e cofres no mapa. Os pontos e recompensas podem depender do progresso da história.</p></div>
+<div class="notice">Não incluí valores de pagamento nem uma rota de glitch como garantidos sem confirmação reproduzível. Se um método deixar de funcionar após patch, ele deve ser tratado como corrigido.</div>
+</section>
+<section id="glitches" class="page"><h2 class="section">⚡ Glitches e exploits</h2>
+<div class="card"><h3>Como avaliar um glitch</h3><p class="muted">Antes de tentar: confira a versão do jogo, a data do relato, se há vídeo demonstrando o método e comentários recentes confirmando que ainda funciona.</p><span class="pill">STATUS: A CONFIRMAR</span></div>
+<div class="card"><h3>Relatos da comunidade</h3><p class="muted">Consulte os marcadores e relatos atualizados. Este guia não apresenta rumor como glitch ativo nem promete dinheiro infinito.</p><a class="btn secondary" href="https://gta6bugs.com/map" target="_blank" rel="noopener">CONSULTAR MARCADORES ↗</a></div>
+</section>
+<section id="collect" class="page"><h2 class="section">🔎 Checklist pessoal</h2><p class="muted">Marque os itens conforme explorar. Seu progresso é salvo automaticamente neste aparelho e navegador.</p><div class="card"><div id="checks"></div><button class="btn secondary" onclick="resetChecks()">ZERAR CHECKLIST</button></div></section>
+<section id="arsenal" class="page"><h2 class="section">🔫 Arsenal e veículos</h2><div class="card"><h3>Armas</h3><p class="muted">Use a camada de armas/lojas no mapa para localizar pontos conhecidos. Disponibilidade pode depender da missão e do personagem.</p><a class="btn secondary" href="https://mapgenie.io/grand-theft-auto-6/maps/leonida" target="_blank" rel="noopener">LOCALIZAR NO MAPA ↗</a></div><div class="card"><h3>Veículos</h3><p class="muted">Consulte os filtros de veículos, oficinas e garagens. Salve no seu checklist os modelos que deseja encontrar.</p></div></section>
+<section id="tips" class="page"><h2 class="section">🧭 Dicas rápidas</h2><div class="card"><h3>Explore por região</h3><p class="muted">Concentre os objetivos em uma região por vez para reduzir viagens longas e não perder pontos próximos.</p></div><div class="card"><h3>Evite spoilers</h3><p class="muted">Se estiver avançando na história, consulte primeiro lojas e atividades; deixe missões e segredos de história para quando quiser descobrir.</p></div><div class="card"><h3>Atualizações</h3><p class="muted">Depois de cada atualização do jogo, revalide glitches, recompensas e locais que dependem de missão.</p></div></section>
+<div class="footer">LEONIDA GUIDE · Projeto independente de fã. Não afiliado à Rockstar Games.</div>
+</main>
+<nav class="nav"><button class="active" data-page="home" onclick="show('home')"><span>⌂</span>Início</button><button data-page="map" onclick="show('map')"><span>🗺️</span>Mapa</button><button data-page="money" onclick="show('money')"><span>💵</span>Dinheiro</button><button data-page="glitches" onclick="show('glitches')"><span>⚡</span>Glitches</button><button data-page="collect" onclick="show('collect')"><span>☑</span>Checklist</button></nav>
+<script>
+const items=['Explorar Vice City','Explorar Leonida Keys','Explorar Grassrivers','Explorar Port Gellhorn','Explorar Ambrosia','Explorar Mount Kalaga','Encontrar uma loja de armas','Encontrar uma oficina','Encontrar uma garagem','Concluir uma atividade secundária','Encontrar um colecionável','Descobrir um easter egg'];
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo(0,0)}
+function render(){let saved=JSON.parse(localStorage.getItem('leonida-checks')||'{}');document.getElementById('checks').innerHTML=items.map((v,i)=>'<label class="check"><input type="checkbox" data-i="'+i+'" '+(saved[i]?'checked':'')+'><span>'+v+'</span></label>').join('');document.querySelectorAll('#checks input').forEach(el=>el.addEventListener('change',()=>{let s=JSON.parse(localStorage.getItem('leonida-checks')||'{}');s[el.dataset.i]=el.checked;localStorage.setItem('leonida-checks',JSON.stringify(s));update()}));update()}
+function update(){let s=JSON.parse(localStorage.getItem('leonida-checks')||'{}'),n=Object.values(s).filter(Boolean).length;document.getElementById('count').textContent=n+' / '+items.length;document.getElementById('bar').style.width=(n/items.length*100)+'%'}
+function resetChecks(){if(confirm('Apagar todo o seu progresso?')){localStorage.removeItem('leonida-checks');render()}}
+render();
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script>
+</body></html>
